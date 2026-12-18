@@ -1,0 +1,25 @@
+.case-hero { padding: 48px 0 34px }
+.case-hero h1 { font-size: clamp(2.2rem,4.3vw,3.8rem) }
+.case-hero .lead { max-width: none; color: var(--text) }
+.study { max-width: 960px; padding-block: 36px 64px }
+.study video { display: block; width: 100%; aspect-ratio: 16/9; border-radius: 16px; background: #051829 }
+.film-links { display: flex; flex-wrap: wrap; gap: 8px 24px; margin: 16px 0 28px; color: var(--muted) }
+.film-links span { margin-right: auto }
+.study a { color: #97c5ff; text-decoration: underline; text-underline-offset: 3px }
+.metrics { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; margin-block: 26px; color: var(--muted) }
+.metrics div { border-top: 2px solid #65cfc8; padding-top: 12px }
+.metrics strong { display: block; color: #85e2d9; font: 800 clamp(1.6rem,3vw,2.4rem) Manrope,sans-serif; margin-bottom: 8px }
+.study h3 { margin-top: 30px }
+.study table { border-collapse: collapse; width: 100%; margin-block: 26px; font-variant-numeric: tabular-nums }
+.study caption { text-align: left; color: var(--muted); margin-bottom: 12px }
+.study :is(th,td) { text-align: right; padding: 14px 10px; border-bottom: 1px solid var(--border) }
+.study th:first-child { text-align: left }
+.study tbody tr:nth-child(2) { background: #143340; color: #9cece2 }
+@media(max-width:640px) {
+  .metrics { grid-template-columns: 1fr }
+  .study table { font-size: clamp(.72rem,3.35vw,.92rem) }
+  .study :is(th,td) { padding: 12px 2px }
+  .study th { line-height: 1.35 }
+  .study video { border-radius: 8px }
+  .case-hero { padding-block: 28px }
+}
